@@ -1,0 +1,2 @@
+# Kwota_z_wniesienia
+Kwota_z_wniesienia
