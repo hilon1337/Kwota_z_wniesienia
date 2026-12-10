@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101827">
+
+    <title>Kwota z Wniesienia</title>
+
+    <link rel="icon" type="image/png" href="icon-200.png">
+    <link rel="apple-touch-icon" href="icon-200.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <!-- NAGŁÓWEK -->
+        <header class="header">
+
+            <div class="logo">
+                <img src="icon-200.png" alt="Logo Kalkulatora Wniesień">
+            </div>
+
+            <div class="header-text">
+                <h1>KWOTA Z WNIESIENIA</h1>
+                <p>TRANSPORT • CASTORAMA</p>
+            </div>
+
+        </header>
+
+        <!-- KWOTA WNIESIENIA -->
+        <section class="card">
+
+            <h2>Kwota wniesienia</h2>
+
+            <div class="field">
+                <label for="kwotaBrutto">
+                    Kwota wniesienia brutto (zł)
+                </label>
+
+                <input
+                    type="number"
+                    id="kwotaBrutto"
+                    min="0"
+                    step="0.01"
+                    placeholder="Wpisz kwotę, np. 320"
+                    value="320"
+                >
+            </div>
+
+        </section>
+
+        <!-- PARAMETRY WYPŁATY -->
+        <section class="card">
+
+            <h2>Parametry wypłaty</h2>
+
+            <div class="field">
+                <label for="prowizja">
+                    Wybierz prowizję
+                </label>
+
+                <select id="prowizja">
+                    <option value="0.30">30%</option>
+                    <option value="0.35" selected>35%</option>
+                    <option value="0.50">50%</option>
+                </select>
+            </div>
+
+            <div class="field">
+                <label for="liczbaOsob">
+                    Podział wypłaty na osoby
+                </label>
+
+                <select id="liczbaOsob">
+                    <option value="1">1 osoba</option>
+                    <option value="2">2 osoby</option>
+                    <option value="3" selected>3 osoby</option>
+                    <option value="4">4 osoby</option>
+                </select>
+            </div>
+
+        </section>
+
+        <!-- PODSUMOWANIE -->
+        <section class="card summary">
+
+            <h2>Podsumowanie wypłaty</h2>
+
+            <div class="result-row">
+                <span>Kwota brutto</span>
+                <strong id="wynikBrutto">320,00 zł</strong>
+            </div>
+
+            <div class="result-row">
+                <span>Kwota netto</span>
+                <strong id="wynikNetto">260,16 zł</strong>
+            </div>
+
+            <div class="result-row">
+                <span>Prowizja</span>
+                <strong id="wynikProwizja">91,06 zł</strong>
+            </div>
+
+            <div class="result-row">
+                <span>Liczba osób</span>
+                <strong id="wynikOsoby">3 osoby</strong>
+            </div>
+
+            <div class="total-row">
+                <span>NA RĘKĘ / OSOBA</span>
+                <strong id="wynikNaOsobe">30,35 zł</strong>
+            </div>
+
+        </section>
+
+        <!-- LOG OBLICZEŃ -->
+        <section class="card log-card">
+
+            <h2>LOG OBLICZEŃ</h2>
+
+            <div id="log">
+                <p>Wprowadź dane, aby zobaczyć szczegóły obliczeń.</p>
+            </div>
+
+        </section>
+
+        <!-- RESET -->
+        <button id="reset" class="reset-button">
+            WYCZYŚĆ KALKULATOR
+        </button>
+
+        <footer>
+            KWOTA Z WNIESIENIA • TRANSPORT CASTORAMA
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

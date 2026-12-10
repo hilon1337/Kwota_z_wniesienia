@@ -1,0 +1,243 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #101827;
+    color: #ffffff;
+    padding: 20px 14px;
+}
+
+.container {
+    width: 100%;
+    max-width: 520px;
+    margin: 0 auto;
+}
+
+/* NAGŁÓWEK */
+
+.header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 16px;
+    margin-bottom: 28px;
+}
+
+.logo {
+    width: 76px;
+    height: 76px;
+    border-radius: 17px;
+    overflow: hidden;
+}
+
+.logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+.header-text h1 {
+    font-size: 23px;
+    font-weight: 900;
+    color: #ffffff;
+    letter-spacing: 0.5px;
+}
+
+.header-text p {
+    margin-top: 8px;
+    color: #f5c542;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2.5px;
+}
+
+/* KARTY */
+
+.card {
+    background: #1b2638;
+    border: 1px solid #29374d;
+    border-radius: 16px;
+    padding: 20px;
+    margin-bottom: 18px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.card h2 {
+    color: #f5c542;
+    font-size: 17px;
+    margin-bottom: 20px;
+}
+
+/* POLA */
+
+.field {
+    margin-bottom: 16px;
+}
+
+.field:last-child {
+    margin-bottom: 0;
+}
+
+.field label {
+    display: block;
+    font-size: 13px;
+    color: #cbd5e1;
+    margin-bottom: 8px;
+}
+
+input[type="number"],
+select {
+    width: 100%;
+    height: 46px;
+    border: 1px solid #3b4a61;
+    border-radius: 9px;
+    background: #111c2c;
+    color: #ffffff;
+    padding: 0 13px;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus,
+select:focus {
+    border-color: #f5c542;
+}
+
+/* PODSUMOWANIE */
+
+.summary {
+    border-color: #f5c542;
+}
+
+.result-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 0;
+    border-bottom: 1px solid #344155;
+    font-size: 13px;
+    color: #cbd5e1;
+}
+
+.result-row strong {
+    color: #ffffff;
+    white-space: nowrap;
+    font-size: 14px;
+}
+
+.total-row {
+    margin-top: 18px;
+    padding: 17px 14px;
+    border-radius: 11px;
+    background: #f5c542;
+    color: #101827;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    font-weight: 900;
+}
+
+.total-row span {
+    font-size: 13px;
+}
+
+.total-row strong {
+    font-size: 21px;
+    white-space: nowrap;
+}
+
+/* LOG OBLICZEŃ */
+
+.log-card {
+    background: #141f30;
+}
+
+#log {
+    color: #cbd5e1;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.log-section {
+    padding: 12px 0;
+    border-bottom: 1px solid #344155;
+}
+
+.log-section:last-child {
+    border-bottom: none;
+}
+
+.log-section strong {
+    display: block;
+    color: #f5c542;
+    margin-bottom: 4px;
+}
+
+.log-total {
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 15px;
+    margin-top: 12px;
+}
+
+/* PRZYCISK */
+
+.reset-button {
+    width: 100%;
+    height: 48px;
+    margin-bottom: 18px;
+    border: 1px solid #f5c542;
+    border-radius: 10px;
+    background: transparent;
+    color: #f5c542;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.reset-button:hover {
+    background: #f5c542;
+    color: #101827;
+}
+
+/* STOPKA */
+
+footer {
+    text-align: center;
+    color: #64748b;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    padding: 10px 0 20px;
+}
+
+/* TELEFONY */
+
+@media (max-width: 360px) {
+    .header-text h1 {
+        font-size: 19px;
+    }
+
+    .card {
+        padding: 16px;
+    }
+
+    .total-row strong {
+        font-size: 18px;
+    }
+
+    .result-row {
+        font-size: 12px;
+    }
+}
